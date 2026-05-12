@@ -1,0 +1,5 @@
+{
+  "extends": ["stylelint-config-prettier"],
+  "rules": {},
+  "ignoreFiles": ["node_modules/**", ".next/**", "out/**", "build/**"]
+}
